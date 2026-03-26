@@ -1,0 +1,20 @@
+# Google OAuth credentials — never commit these!
+client_secret*.json
+token.pickle
+credentials.json
+
+# Progress file (personal to each user's run)
+progress.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temp files
+temp_videos/
+*.tmp
